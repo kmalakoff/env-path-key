@@ -1,4 +1,4 @@
-import startsCaseInsensitiveFn from './startsCaseInsensitiveFn.ts';
+import startsCaseInsensitiveFn from './starts-case-insensitive-fn.ts';
 
 const startsPath = startsCaseInsensitiveFn('path');
 
